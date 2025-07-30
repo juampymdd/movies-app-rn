@@ -1,50 +1,80 @@
-# Welcome to your Expo app 👋
+# 🎬 Movies App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Una aplicación móvil hecha con Expo, React Native, TypeScript y NativeWind para explorar películas populares, mejor valoradas y próximas a estrenarse. Utiliza la API de TMDB y está optimizada para un look moderno y responsivo.
 
-## Get started
+## 🚀 Características
 
-1. Install dependencies
+- **Listado de películas**: Explora películas en cartelera, populares, mejor valoradas y próximas a estrenarse.
+- **Carrusel de imágenes**: Visualiza los pósters destacados en un slideshow interactivo.
+- **Búsqueda rápida**: Encuentra películas fácilmente (puedes agregar esta feature si aún no está).
+- **UI moderna**: Estilos con Tailwind (NativeWind) y soporte para modo oscuro.
+- **Tipado estricto**: Proyecto en TypeScript para mayor robustez.
+- **Consumo eficiente de API**: Manejo de datos y caché con React Query.
+- **Soporte multiplataforma**: Funciona en Android, iOS y web (Expo Go).
 
-   ```bash
-   npm install
+## 🛠️ Tecnologías principales
+
+- [Expo](https://expo.dev/)
+- [React Native](https://reactnative.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [NativeWind (Tailwind CSS para RN)](https://www.nativewind.dev/)
+- [React Query](https://tanstack.com/query/latest)
+- [TMDB API](https://www.themoviedb.org/documentation/api)
+
+## 📦 Instalación
+
+1. **Clona el repositorio:**
+   ```sh
+   git clone <url-del-repo>
+   cd 06-movies-app
    ```
+2. **Instala dependencias:**
+   ```sh
+   bun install
+   # o
+   npm install
+   # o
+   yarn install
+   ```
+3. **Configura la API Key de TMDB:**
+   - Crea un archivo `.env` en la raíz:
+     ```env
+     TMDB_API_KEY=tu_api_key_aqui
+     ```
+   - Puedes obtener una API key gratis en [TMDB](https://www.themoviedb.org/settings/api).
 
-2. Start the app
-
-   ```bash
+4. **Ejecuta la app:**
+   ```sh
+   bun run dev
+   # o
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+## 📁 Estructura del proyecto
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+├── app/
+│   ├── _layout.tsx         # Layout principal y providers
+│   └── home/index.tsx      # Pantalla principal (Home)
+├── assets/                 # Imágenes y fuentes
+├── presentation/
+│   ├── components/         # Componentes reutilizables
+│   └── hooks/              # Custom hooks (ej: useMovies)
+├── global.css              # Estilos globales
+├── tailwind.config.js      # Configuración de NativeWind
+├── tsconfig.json           # Configuración TypeScript
+└── ...
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
 
-## Learn more
+## 🤝 Contribuciones
 
-To learn more about developing your project with Expo, look at the following resources:
+¡Las contribuciones son bienvenidas! Abre un issue o un pull request para sugerir mejoras o reportar bugs.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## 📄 Licencia
 
-## Join the community
+MIT
 
-Join our community of developers creating universal apps.
+---
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Hecho con ❤️ por Juan Pablo Maddoni y la comunidad.
