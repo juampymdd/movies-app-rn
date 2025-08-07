@@ -33,7 +33,7 @@ const HomeScreen = () => {
         <MainSlideShow movies={nowPlaying.data ?? []} />
         {/* Popular */}
         <MovieHorizontalList movies={popular.data ?? []} title="Populares" />
-        
+
         {/* Top Rated */}
         <MovieHorizontalList
           movies={topRated.data?.pages.flat() ?? []}
